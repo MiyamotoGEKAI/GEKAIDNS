@@ -1,0 +1,4 @@
+{
+  "/api/dns/detect/route": "app/api/dns/detect/route.js",
+  "/page": "app/page.js"
+}

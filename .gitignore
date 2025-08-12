@@ -1,0 +1,108 @@
+# GEKAI DNS Optimizer
+# GitHub için özel dosyalar ve ayarlar
+
+# Sistem dosyaları
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log dosyaları
+*.log
+logs/
+
+# Geçici dosyalar
+*.tmp
+*.temp
+*.cache
+
+# Windows dosyaları
+desktop.ini
+$RECYCLE.BIN/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build çıktıları
+dist/
+build/
+out/
+
+# Test çıktıları
+coverage/
+.nyc_output/
+
+# Ortam değişkenleri
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Kişisel dosyalar
+*.key
+*.pem
+*.p12
+*.crt
+
+# Yedekler
+*.bak
+*.backup
+
+# Kullanıcı özel ayarları
+settings.json
+user-settings.json
+
+# Proje özel
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+
+# Test veritabanları
+*.db
+*.sqlite
+*.sqlite3
+
+# Sıkıştırılmış dosyalar
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Mac OS
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Proje özel dosyaları
+!*.bat
+!*.ps1
+!*.md
+!*.txt
+!*.yml
+!*.yaml
+!*.json

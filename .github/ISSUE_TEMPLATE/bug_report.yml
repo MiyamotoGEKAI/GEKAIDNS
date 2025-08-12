@@ -1,0 +1,154 @@
+name: Bug Report
+description: Report a bug to help us improve GEKAI DNS Optimizer
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug in GEKAI DNS Optimizer!
+        Please fill out the form below to help us understand and reproduce the issue.
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what the bug is
+      placeholder: Describe the bug in detail...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to reproduce the behavior
+      placeholder: |
+        1. Go to '...'
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: A clear and concise description of what you expected to happen
+      placeholder: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: A clear and concise description of what actually happened
+      placeholder: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If applicable, add screenshots to help explain your problem
+      placeholder: You can drag and drop images here or paste them from clipboard
+
+  - type: dropdown
+    id: windows-version
+    attributes:
+      label: Windows Version
+      description: What version of Windows are you using?
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows 8.1
+        - Windows 8
+        - Windows 7
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Architecture
+      description: What architecture is your Windows installation?
+      options:
+        - 64-bit
+        - 32-bit
+    validations:
+      required: true
+
+  - type: dropdown
+    id: script-version
+    attributes:
+      label: Script Version
+      description: Which version of the script are you using?
+      options:
+        - GEKAI-EN-BASIT.bat
+        - GEKAI-One-Click.bat
+        - GEKAI-Ultra-Simple.bat
+        - GEKAI-DNS-Turkce.bat
+        - GEKAI-PowerShell-Simple.ps1
+        - GEKAI-DNS-Optimizer-Pro.bat
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: network-type
+    attributes:
+      label: Network Type
+      description: What type of network connection are you using?
+      options:
+        - Wi-Fi
+        - Ethernet
+        - Mobile Hotspot
+        - VPN
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: error-messages
+    attributes:
+      label: Error Messages
+      description: If you received any error messages, please paste them here
+      placeholder: Paste error messages here...
+      render: shell
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context about the problem here
+      placeholder: Any additional information that might be helpful...
+
+  - type: checkboxes
+    id: troubleshooting
+    attributes:
+      label: Troubleshooting Steps Taken
+      description: Check all the troubleshooting steps you've already tried
+      options:
+        - label: Ran the script as administrator
+        - label: Tried different script versions
+        - label: Restarted the computer
+        - label: Disabled antivirus temporarily
+        - label: Checked network connection
+        - label: Manually tested DNS servers
+        - label: Reviewed troubleshooting documentation
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Agreement
+      description: Please confirm the following
+      options:
+        - label: I have read the troubleshooting guide
+        - label: I have searched existing issues
+        - label: I agree to follow this project's Code of Conduct
+        - label: I understand that this is a volunteer project and response times may vary
+      required: true
